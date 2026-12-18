@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="100%" role="img">
+
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+    .panel-dark { fill: #0f172a; stroke: #334155; stroke-width: 1.5; rx: 10; }
+    .panel-orange { fill: #fff7ed; stroke: #fb923c; stroke-width: 1.5; rx: 10; }
+    .panel-danger { fill: #fef2f2; stroke: #f87171; stroke-width: 1.5; rx: 10; }
+    .panel-ok { fill: #f0fdf4; stroke: #4ade80; stroke-width: 1.5; rx: 10; }
+    .panel-blue { fill: #eff6ff; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+    .title { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 14px; fill: #475569; }
+    .h { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .h-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; fill: #f8fafc; }
+    .t { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 13.5px; fill: #334155; }
+    .t-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 13.5px; fill: #cbd5e1; }
+    .badge { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 13px; font-weight: 700; }
+    .flow { stroke: #ea580c; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-blue { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-green { stroke: #16a34a; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .pulse { animation: pulseNode 2.6s ease-in-out infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -22; } }
+    @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .flow-blue, .flow-green, .pulse { animation: none !important; }
+    }
+  </style>
+
+
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+<rect class="bg" x="0" y="0" width="900" height="390" rx="12"/>
+
+  <text x="450" y="34" text-anchor="middle" class="title">2026 網路中斷歸因與低軌衛星（Starlink）韌性權衡</text>
+  <text x="450" y="58" text-anchor="middle" class="subtitle">當 74% 斷網來自電網、戰火與命令，單純「拉兩條海纜」已不足以應對共同失效風險</text>
+
+  <rect class="panel-danger" x="24" y="84" width="414" height="270" rx="10"/>
+  <text x="42" y="114" class="h" fill="#b91c1c">137 起網路中斷：102 起與電網/戰爭/命令有關</text>
+  <!-- Bar chart inside SVG -->
+  <rect x="42" y="136" width="280" height="26" rx="4" fill="#ef4444"/>
+  <text x="332" y="154" class="t" font-weight="700">政府斷網令：40 起</text>
+
+  <rect x="42" y="174" width="210" height="26" rx="4" fill="#f97316"/>
+  <text x="262" y="192" class="t" font-weight="700">電網與電廠故障：30 起（23 國）</text>
+
+  <rect x="42" y="212" width="224" height="26" rx="4" fill="#b91c1c"/>
+  <text x="276" y="230" class="t" font-weight="700">戰爭/天災電力/其他主因：32 起</text>
+
+  <rect x="42" y="250" width="245" height="26" rx="4" fill="#94a3b8"/>
+  <text x="297" y="268" class="t">海纜／技術維護等其餘事故：35 起</text>
+
+  <text x="42" y="308" class="t">• 電網癱瘓會一次打掉多家電信商、基地台與機房</text>
+  <text x="42" y="332" class="t">• 伊朗民眾全年離線 110 天；阿聯雲端區受創 31 天</text>
+
+  <path class="flow-green" d="M 438 219 L 478 219" marker-end="url(#arrow-green)"/>
+
+  <rect class="panel-ok" x="478" y="84" width="398" height="270" rx="10"/>
+  <text x="496" y="114" class="h" fill="#15803d">Starlink：異質備援 vs 新的集中依賴</text>
+  <text x="496" y="146" class="h">✓ 韌性收益（填補缺口）</text>
+  <text x="496" y="170" class="t">• 不完全依賴當地最後一哩與實體海纜</text>
+  <text x="496" y="194" class="t">• 福克蘭群島 70%、聖赫倫那 52% 流量占比</text>
+  <text x="496" y="218" class="t">• 在網速較慢國家，84% 國家實測優於本地網</text>
+  <line x1="496" y1="238" x2="860" y2="238" stroke="#86efac" stroke-width="1"/>
+  <text x="496" y="264" class="h" fill="#c2410c">⚠ 依賴代價（新單點風險）</text>
+  <text x="496" y="288" class="t">• 14 國與地區依賴單一境外商業衛星業者居首</text>
+  <text x="496" y="312" class="t">• 終端設備仍須電力，且受當地執照與命令限制</text>
+  <text x="496" y="336" class="badge" fill="#15803d">準則：地面為主時當備援；衛星為主時要另找備援</text>
+
+</svg>

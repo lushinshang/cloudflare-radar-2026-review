@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" width="100%" role="img">
+
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+    .panel-dark { fill: #0f172a; stroke: #334155; stroke-width: 1.5; rx: 10; }
+    .panel-orange { fill: #fff7ed; stroke: #fb923c; stroke-width: 1.5; rx: 10; }
+    .panel-danger { fill: #fef2f2; stroke: #f87171; stroke-width: 1.5; rx: 10; }
+    .panel-ok { fill: #f0fdf4; stroke: #4ade80; stroke-width: 1.5; rx: 10; }
+    .panel-blue { fill: #eff6ff; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+    .title { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #475569; }
+    .h { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+    .h-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #f8fafc; }
+    .t { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #334155; }
+    .t-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #cbd5e1; }
+    .badge { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; }
+    .flow { stroke: #ea580c; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-blue { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-green { stroke: #16a34a; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .pulse { animation: pulseNode 2.6s ease-in-out infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -22; } }
+    @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .flow-blue, .flow-green, .pulse { animation: none !important; }
+    }
+  </style>
+
+
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+<rect class="bg" x="0" y="0" width="420" height="620" rx="12"/>
+
+  <text x="210" y="32" text-anchor="middle" class="title">斷網歸因與 Starlink 韌性權衡</text>
+  <text x="210" y="56" text-anchor="middle" class="subtitle">74% 斷網源於電網、戰火與政府命令</text>
+
+  <rect class="panel-danger" x="16" y="74" width="388" height="236" rx="10"/>
+  <text x="32" y="100" class="h" fill="#b91c1c">137 起網路中斷次數分佈</text>
+  <rect x="32" y="118" width="210" height="22" rx="4" fill="#ef4444"/>
+  <text x="250" y="135" class="t" font-weight="700">斷網令：40 起</text>
+  <rect x="32" y="150" width="160" height="22" rx="4" fill="#f97316"/>
+  <text x="200" y="167" class="t" font-weight="700">電網故障：30 起</text>
+  <rect x="32" y="182" width="170" height="22" rx="4" fill="#b91c1c"/>
+  <text x="210" y="199" class="t" font-weight="700">戰火/災電等：32 起</text>
+  <rect x="32" y="214" width="185" height="22" rx="4" fill="#94a3b8"/>
+  <text x="225" y="231" class="t">海纜/維運等：35 起</text>
+  <text x="32" y="264" class="t">• 全國停電會同時打掉多家業者與機房</text>
+  <text x="32" y="288" class="t">• 阿聯雲端區亦曾因衝突受影響 31 天</text>
+
+  <path class="flow-green" d="M 210 310 L 210 336" marker-end="url(#arrow-green)"/>
+
+  <rect class="panel-ok" x="16" y="338" width="388" height="260" rx="10"/>
+  <text x="32" y="364" class="h" fill="#15803d">Starlink：填補缺口 vs 新集中風險</text>
+  <text x="32" y="394" class="h">✓ 作為異質備援的優勢</text>
+  <text x="32" y="418" class="t">• 繞開當地最後一哩與實體海纜破壞</text>
+  <text x="32" y="442" class="t">• 在 114 國進前五，慢網速區表現突出</text>
+  <text x="32" y="474" class="h" fill="#c2410c">⚠ 單點依賴代價</text>
+  <text x="32" y="498" class="t">• 14 國躍居第一，營運受單一商業公司牽動</text>
+  <text x="32" y="522" class="t">• 地面終端仍依賴供電與當地法規執照</text>
+  <text x="32" y="556" class="badge" fill="#15803d">結論：填補缺口而非取代光纖，仍需備援</text>
+
+</svg>

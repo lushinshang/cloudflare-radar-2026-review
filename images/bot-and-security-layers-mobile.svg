@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 660" width="100%" role="img">
+
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+    .panel-dark { fill: #0f172a; stroke: #334155; stroke-width: 1.5; rx: 10; }
+    .panel-orange { fill: #fff7ed; stroke: #fb923c; stroke-width: 1.5; rx: 10; }
+    .panel-danger { fill: #fef2f2; stroke: #f87171; stroke-width: 1.5; rx: 10; }
+    .panel-ok { fill: #f0fdf4; stroke: #4ade80; stroke-width: 1.5; rx: 10; }
+    .panel-blue { fill: #eff6ff; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+    .title { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #475569; }
+    .h { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+    .h-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #f8fafc; }
+    .t { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #334155; }
+    .t-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #cbd5e1; }
+    .badge { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; }
+    .flow { stroke: #ea580c; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-blue { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-green { stroke: #16a34a; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .pulse { animation: pulseNode 2.6s ease-in-out infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -22; } }
+    @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .flow-blue, .flow-green, .pulse { animation: none !important; }
+    }
+  </style>
+
+
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+<rect class="bg" x="0" y="0" width="420" height="660" rx="12"/>
+
+  <text x="210" y="32" text-anchor="middle" class="title">三層防禦縱深與盲區</text>
+  <text x="210" y="56" text-anchor="middle" class="subtitle">路由、傳輸與應用層各自守住不同邊界</text>
+
+  <rect class="panel-blue" x="16" y="74" width="388" height="162" rx="10"/>
+  <text x="32" y="100" class="h" fill="#1d4ed8">1. 路由層（RPKI/ROA + ASPA）</text>
+  <text x="32" y="126" class="t">• 70% IPv4 路由已有 ROA 授權涵蓋</text>
+  <text x="32" y="150" class="t">• ASPA 紀錄約 4,500 筆，補強路徑驗證</text>
+  <text x="32" y="174" class="t">• 盲區：僅有 ROA 不等於網路會主動拒收</text>
+  <text x="32" y="204" class="badge" fill="#1d4ed8">保護「流量往哪裡去」，防 BGP 劫持</text>
+
+  <path class="flow-blue" d="M 210 236 L 210 260" marker-end="url(#arrow-blue)"/>
+
+  <rect class="panel-ok pulse" x="16" y="262" width="388" height="162" rx="10"/>
+  <text x="32" y="288" class="h" fill="#15803d">2. 傳輸層（後量子金鑰協議）</text>
+  <text x="32" y="314" class="t">• 73% 連 Cloudflare 人類 HTTPS 已啟用</text>
+  <text x="32" y="338" class="t">• 採 X25519MLKEM768 防先錄後解攻擊</text>
+  <text x="32" y="362" class="t">• 盲區：網站憑證驗證目標提前至 2027 年</text>
+  <text x="32" y="392" class="badge" fill="#15803d">保護「內容機密」，不防流量被導走</text>
+
+  <path class="flow" d="M 210 424 L 210 448" marker-end="url(#arrow-orange)"/>
+
+  <rect class="panel-orange" x="16" y="450" width="388" height="184" rx="10"/>
+  <text x="32" y="476" class="h" fill="#c2410c">3. 應用層（60% HTML 為 Bot）</text>
+  <text x="32" y="502" class="t">• 自動化增速 94%，爬蟲掃長尾拖垮快取</text>
+  <text x="32" y="526" class="t">• 已驗證 Bot 不等於一律允許抓取</text>
+  <text x="32" y="550" class="t">• 須區分搜尋、AI 訓練與代表人類的代理</text>
+  <text x="32" y="580" class="badge" fill="#c2410c">策略：依身分、用途與成本決定放行或限速</text>
+  <text x="32" y="606" class="t">並將人類與 Bot 的快取命中率分開監控</text>
+
+</svg>

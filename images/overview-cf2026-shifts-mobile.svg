@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 740" width="100%" role="img">
+
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+    .panel-dark { fill: #0f172a; stroke: #334155; stroke-width: 1.5; rx: 10; }
+    .panel-orange { fill: #fff7ed; stroke: #fb923c; stroke-width: 1.5; rx: 10; }
+    .panel-danger { fill: #fef2f2; stroke: #f87171; stroke-width: 1.5; rx: 10; }
+    .panel-ok { fill: #f0fdf4; stroke: #4ade80; stroke-width: 1.5; rx: 10; }
+    .panel-blue { fill: #eff6ff; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+    .title { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #475569; }
+    .h { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+    .h-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 16.5px; font-weight: 700; fill: #f8fafc; }
+    .t { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #334155; }
+    .t-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; fill: #cbd5e1; }
+    .badge { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; }
+    .flow { stroke: #ea580c; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-blue { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-green { stroke: #16a34a; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .pulse { animation: pulseNode 2.6s ease-in-out infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -22; } }
+    @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .flow-blue, .flow-green, .pulse { animation: none !important; }
+    }
+  </style>
+
+
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+<rect class="bg" x="0" y="0" width="420" height="740" rx="12"/>
+
+  <text x="210" y="32" text-anchor="middle" class="title">2026 網際網路四大轉折</text>
+  <text x="210" y="56" text-anchor="middle" class="subtitle">Cloudflare Radar 毫秒級年度觀測</text>
+
+  <rect class="panel-orange pulse" x="16" y="74" width="388" height="150" rx="10"/>
+  <text x="32" y="100" class="h" fill="#c2410c">1. 代理化網路：Bot 占 HTML 60%</text>
+  <text x="32" y="126" class="t">• 自動化請求年增 94%（人類僅 27%）</text>
+  <text x="32" y="150" class="t">• 搜尋爬蟲 19%、AI 訓練爬蟲 18%</text>
+  <text x="32" y="174" class="t">• AI 代理計為自動化，實則代表人類辦事</text>
+  <text x="32" y="200" class="badge" fill="#c2410c">防禦從「是不是人」轉向「是否授權」</text>
+
+  <rect class="panel-blue" x="16" y="238" width="388" height="152" rx="10"/>
+  <text x="32" y="264" class="h" fill="#1d4ed8">2. 協定防禦：73% PQC × 70% ROA</text>
+  <text x="32" y="290" class="t">• 73% 人類 HTTPS 用上後量子金鑰協議</text>
+  <text x="32" y="314" class="t">• 70% IPv4 路由有 ROA；ASPA 達 4,500</text>
+  <text x="32" y="338" class="t">• 網站身分憑證後量子化目標提前至 2027</text>
+  <text x="32" y="364" class="badge" fill="#1d4ed8">防線互補：保護路由去向與內容機密</text>
+
+  <rect class="panel-danger" x="16" y="404" width="388" height="154" rx="10"/>
+  <text x="32" y="430" class="h" fill="#b91c1c">3. 實體斷網：74% 源於電網/戰爭/命令</text>
+  <text x="32" y="456" class="t">• 137 起網路中斷中佔 102 起</text>
+  <text x="32" y="480" class="t">• 電網故障 30 起（23 國）；斷網令 40 起</text>
+  <text x="32" y="504" class="t">• 伊朗民眾斷線 110 天；雲端區亦受波及</text>
+  <text x="32" y="530" class="badge" fill="#b91c1c">買兩條海纜不夠，備援須跨電力與管轄權</text>
+
+  <rect class="panel-ok" x="16" y="572" width="388" height="150" rx="10"/>
+  <text x="32" y="598" class="h" fill="#15803d">4. Starlink 居 14 國與地區第一</text>
+  <text x="32" y="624" class="t">• 進入 114 國前五大網路（年初 84 國）</text>
+  <text x="32" y="648" class="t">• 填補慢網速缺口，快網速區仍難取代光纖</text>
+  <text x="32" y="672" class="t">• 半數 IPv4 請求高度集中於 96 個網路</text>
+  <text x="32" y="698" class="badge" fill="#15803d">既是異質備援，也可能成為新的集中點</text>
+
+</svg>

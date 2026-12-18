@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="100%" role="img">
+
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+    .panel-dark { fill: #0f172a; stroke: #334155; stroke-width: 1.5; rx: 10; }
+    .panel-orange { fill: #fff7ed; stroke: #fb923c; stroke-width: 1.5; rx: 10; }
+    .panel-danger { fill: #fef2f2; stroke: #f87171; stroke-width: 1.5; rx: 10; }
+    .panel-ok { fill: #f0fdf4; stroke: #4ade80; stroke-width: 1.5; rx: 10; }
+    .panel-blue { fill: #eff6ff; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+    .title { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 14px; fill: #475569; }
+    .h { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .h-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 15px; font-weight: 700; fill: #f8fafc; }
+    .t { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 13.5px; fill: #334155; }
+    .t-white { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 13.5px; fill: #cbd5e1; }
+    .badge { font-family: "Noto Sans TC", "PingFang TC", sans-serif; font-size: 13px; font-weight: 700; }
+    .flow { stroke: #ea580c; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-blue { stroke: #2563eb; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .flow-green { stroke: #16a34a; stroke-width: 2.2; fill: none; stroke-dasharray: 6 5; animation: dashFlow 1.8s linear infinite; }
+    .pulse { animation: pulseNode 2.6s ease-in-out infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -22; } }
+    @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .flow-blue, .flow-green, .pulse { animation: none !important; }
+    }
+  </style>
+
+
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+<rect class="bg" x="0" y="0" width="900" height="420" rx="12"/>
+
+  <text x="450" y="34" text-anchor="middle" class="title">防禦縱深對照：為什麼「加密 73%」仍不能阻止流量被劫持或爬垮？</text>
+  <text x="450" y="58" text-anchor="middle" class="subtitle">應用層 Bot 分級、BGP 路由層（RPKI/ASPA）與 TLS 傳輸層（ML-KEM）各自守住不同邊界</text>
+
+  <rect class="panel-blue" x="24" y="84" width="268" height="270" rx="10"/>
+  <text x="158" y="114" text-anchor="middle" class="h" fill="#1d4ed8">路由層：流量往哪裡去</text>
+  <text x="40" y="144" class="t">• 威脅：BGP 路由劫持與洩漏</text>
+  <text x="40" y="168" class="t">• ROA 涵蓋率：70% IPv4 路由</text>
+  <text x="40" y="192" class="t">  （驗證「誰有權宣告前綴」）</text>
+  <text x="40" y="220" class="t">• ASPA：約 4,500 筆紀錄</text>
+  <text x="40" y="244" class="t">  （補強「上游路徑是否合理」）</text>
+  <line x1="40" y1="266" x2="276" y2="266" stroke="#93c5fd" stroke-width="1"/>
+  <text x="40" y="294" class="badge" fill="#1d4ed8">盲區：僅有 ROA 不等於已攔截</text>
+  <text x="40" y="318" class="t">須各網路實際啟用拒絕無效路由</text>
+
+  <path class="flow-blue" d="M 292 219 L 316 219" marker-end="url(#arrow-blue)"/>
+
+  <rect class="panel-ok pulse" x="316" y="84" width="268" height="270" rx="10"/>
+  <text x="450" y="114" text-anchor="middle" class="h" fill="#15803d">傳輸層：裡面裝什麼</text>
+  <text x="332" y="144" class="t">• 威脅：先錄製、日後量子解密</text>
+  <text x="332" y="168" class="t">• PQC 協議：73% 人類 HTTPS</text>
+  <text x="332" y="192" class="t">  （X25519MLKEM768 混合加密）</text>
+  <text x="332" y="220" class="t">• 傳統＋後量子演算法雙重鎖定</text>
+  <text x="332" y="244" class="t">  任一未被破解即維持機密性</text>
+  <line x1="332" y1="266" x2="568" y2="266" stroke="#86efac" stroke-width="1"/>
+  <text x="332" y="294" class="badge" fill="#15803d">盲區：身分憑證尚未全面後量子</text>
+  <text x="332" y="318" class="t">全面後量子化目標提前至 2027 年</text>
+
+  <path class="flow" d="M 584 219 L 608 219" marker-end="url(#arrow-orange)"/>
+
+  <rect class="panel-orange" x="608" y="84" width="268" height="270" rx="10"/>
+  <text x="742" y="114" text-anchor="middle" class="h" fill="#c2410c">應用層：誰在讀你的網頁</text>
+  <text x="624" y="144" class="t">• 現況：60% HTML 請求為 Bot</text>
+  <text x="624" y="168" class="t">• 已驗證 Bot 內涵：搜尋 19%、</text>
+  <text x="624" y="192" class="t">  AI 訓練 18%（另含 AI 代理）</text>
+  <text x="624" y="220" class="t">• 一刀切全擋將損失搜尋與代理</text>
+  <text x="624" y="244" class="t">• 須分開量測人類與 Bot 快取命中</text>
+  <line x1="624" y1="266" x2="860" y2="266" stroke="#fdba74" stroke-width="1"/>
+  <text x="624" y="294" class="badge" fill="#c2410c">關鍵：Bot 驗證不等於自動允許</text>
+  <text x="624" y="318" class="t">須依身分、用途與長尾負載分級</text>
+
+  <text x="450" y="390" text-anchor="middle" class="subtitle">三層防禦各司其職：即使流量被劫持，TLS 仍保機密；但加密擋不住繞路，也擋不住合法格式的 AI 爬蟲</text>
+
+</svg>
